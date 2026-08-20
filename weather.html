@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Live weather information using the OpenWeatherMap API.">
+
+    <meta name="author" content="Emmanuel Francis">
+
+    <meta name="keywords" content="Weather, OpenWeatherMap, Emmanuel Francis, Live Weather">
+
+    <title>Live Weather | Emmanuel Francis</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+
+<body>
+
+
+    <!-- =========================
+         HEADER
+    ========================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <a href="index.html">
+                    Emmanuel<span>.</span>
+                </a>
+
+            </div>
+
+
+            <ul class="nav-links">
+
+                <li>
+                    <a href="index.html">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="profile.html">
+                        Profile
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cv.html">
+                        CV
+                    </a>
+                </li>
+
+                <li>
+                    <a href="education.html">
+                        Education
+                    </a>
+                </li>
+
+                <li>
+                    <a href="projects.html">
+                        Projects
+                    </a>
+                </li>
+
+                <li>
+                    <a href="activities.html">
+                        Activities
+                    </a>
+                </li>
+
+                <li>
+                    <a href="articles.html">
+                        Articles
+                    </a>
+                </li>
+
+                <li>
+                    <a href="weather.html" class="active">
+                        Weather
+                    </a>
+                </li>
+
+                <li>
+                    <a href="contact.html">
+                        Contact
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =========================
+         MAIN CONTENT
+    ========================== -->
+
+    <main>
+
+
+        <!-- Page Header -->
+
+        <section class="page-header">
+
+            <p class="intro-label">
+                LIVE WEATHER
+            </p>
+
+
+            <h1>
+                Check the <span>Weather.</span>
+            </h1>
+
+
+            <p>
+                Get current weather information for any city
+                using the OpenWeatherMap API.
+            </p>
+
+        </section>
+
+
+
+        <!-- =========================
+             WEATHER SECTION
+        ========================== -->
+
+        <section class="weather-section">
+
+
+            <article class="weather-container">
+
+
+                <!-- Search -->
+
+                <div class="weather-search">
+
+                    <label for="cityInput">
+                        Enter City
+                    </label>
+
+
+                    <div class="weather-search-box">
+
+                        <input type="text" id="cityInput" placeholder="Example: Kochi">
+
+
+                        <button type="button" id="weatherButton">
+
+                            Get Weather
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- Loading -->
+
+                <p id="weatherLoading" class="weather-loading">
+
+                    Loading...
+
+                </p>
+
+
+
+                <!-- Error -->
+
+                <p id="weatherError" class="weather-error">
+                </p>
+
+
+
+                <!-- =====================
+                     WEATHER RESULT
+                ====================== -->
+
+                <div id="weatherResult" class="weather-result">
+
+
+                    <div class="weather-icon-container">
+
+                        <img id="weatherIcon" src="" alt="Weather icon">
+
+                    </div>
+
+
+                    <div class="weather-information">
+
+
+                        <p class="weather-label">
+                            CURRENT WEATHER
+                        </p>
+
+
+                        <h2 id="weatherCity">
+                            --
+                        </h2>
+
+
+                        <div class="temperature">
+
+                            <span id="weatherTemperature">
+                                --
+                            </span>
+
+                            <span>
+                                °C
+                            </span>
+
+                        </div>
+
+
+                        <p id="weatherDescription" class="weather-description">
+
+                            --
+
+                        </p>
+
+
+                    </div>
+
+                </div>
+
+
+            </article>
+
+        </section>
+
+
+
+        <!-- =========================
+             API INFORMATION
+        ========================== -->
+
+        <section class="content-section">
+
+            <article>
+
+                <h2>
+                    About This Feature
+                </h2>
+
+
+                <p>
+                    This weather section uses JavaScript's
+                    Fetch API to request current weather data
+                    from OpenWeatherMap without reloading
+                    the page.
+                </p>
+
+
+                <ul class="styled-list">
+
+                    <li>
+                        City search
+                    </li>
+
+                    <li>
+                        Current temperature in Celsius
+                    </li>
+
+                    <li>
+                        Weather description
+                    </li>
+
+                    <li>
+                        Dynamic weather icon
+                    </li>
+
+                    <li>
+                        Invalid city handling
+                    </li>
+
+                    <li>
+                        Network and API error handling
+                    </li>
+
+                </ul>
+
+            </article>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer>
+
+        <p>
+            © 2026 Emmanuel Francis.
+            All Rights Reserved.
+        </p>
+
+
+        <p>
+            AI & Data Science Developer
+        </p>
+
+    </footer>
+
+
+
+    <!-- External JavaScript -->
+
+    <script src="js/script.js"></script>
+
+
+</body>
+
+</html>
